@@ -1,8 +1,8 @@
 Qabel documentation
 ===================
 
-Please have a look at the sidebar and get started with the [TOC](https://github.com/Qabel/qabel-doc/wiki/Table-of-contents).
 
-Useful pages are listed there. Draft / WIP / currently deprecated pages etc. are also in this wiki and can be found using the "Pages" button on the right hand.
+Our documentation has been moved to a better place. Please have a look at our [official documentation page](https://qabel.github.io).
 
-Other documentation resources can be found directly in this [repository](https://github.com/Qabel/qabel-doc).
+
+This wiki is **deprecated** and will likely be removed. See [this issue](https://github.com/Qabel/qabel-doc/issues/85) for details.
